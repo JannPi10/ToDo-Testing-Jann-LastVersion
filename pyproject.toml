@@ -1,0 +1,16 @@
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo-testing-walter"
+version = "0.2.0"
+requires-python = ">=3.10"
+
+[project.scripts]
+todo-cli = "todo.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"
